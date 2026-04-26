@@ -1,0 +1,92 @@
+.titulo{
+    text-align:center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color:rgb(126, 218, 255);
+    padding:15px;
+    margin: 0cm;
+}
+
+.cabecalho{
+    margin: 3px;
+    padding: 0cm;
+}
+
+hr{
+    margin: 0cm;
+    border-top: 3px solid black;
+}
+
+.bio{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 7px;
+    margin: 1px;
+}
+
+.textos{
+    font-style:italic;
+    font-size: 16px;
+    padding: 1px;
+    margin: 1px;
+}
+
+.ias{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(193, 193, 193);
+    padding: 0cm;
+    margin: 0cm;
+
+}
+
+.rodapefinal{
+    background-color:rgb(126, 218, 255);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+.botoes{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgb(126, 218, 255);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px; 
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    transition: background 0.3s; 
+    margin: 5px;   
+}
+.botoes:visited{
+background-color: rgb(193, 193, 193);
+color: rgb(255, 255, 255);
+}
+
+.botoes:hover{
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.3);
+    transform: translateY(-3px);
+}
+
+.botaotopo{
+    display:inline-block;
+    padding: 10px 20px;
+    background-color: rgb(107, 19, 19);
+    color: rgb(255, 255, 255);
+    border-radius: 5px; 
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    margin: 10px auto;
+}
+
+.botaotopo:hover{
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.3);
+    transform: translateY(-3px);
+}
+
+
+
+
+
+
